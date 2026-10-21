@@ -29,9 +29,20 @@ Last Updated May 22nd
 
 ## Luggage Cart (3)
 
+- Added Break off angle to Luggage Cart
 
+***Dev Note:** This change is to have consistency to other heroes like Billy Rising Ram and Silver Boot Kick. This removes the need for Doorman players to jump before they use a cart to angle them up or down*
 
 ## Hotel Guest (4)
+
+- Fixed a bug that refunded Hotel Guest (4) if target died during cast
+***Dev Note:** This fixes a long standing bug that promotes an unintended way of using Hotel Guest (4). This also makes the ability more consistent in similar situations to other abilities*
+
+- Target cleanses and is immune movement and stun debuffs upon entering The Baroness
+***Dev Note:** This prevents unfun and uninteractive situations that can revolve around Hotel Guest (4)*
+
+- Target is unable to use "movement abilities and items" while in The Baronness
+***Dev Note:** This change is mostly focused on rewarding players who know how to complete The Baronness while also ensuring that it effects all Heroes the same*
 
 - Failure to Check Out punishment is now **2 Second stun** *(was 125/275 spirit damage with 1.5x spirit scaling)*
 
@@ -41,9 +52,9 @@ Last Updated May 22nd
 
 ***Dev Note:** This is to give doorman another displacement support option but instead of affecting enemy heroes benefiting ally heroes. Allowing for more team play and support in his special way that is both familiar and fair*
 
-- T1 now grants **+150 damage and -30 Second Cooldown** *(was 1 stamina Drain and -25 Second Cooldown)*
+- T1 now grants **+Drain 50% of max stamina and -35 Second Cooldown** *(was 1 stamina Drain and -25 Second Cooldown)*
 
-***Dev Note:** With the removal of FtCO damage this gives his ult a little boost in both damage and usage frequency to remain competitive to other ult points*
+***Dev Note:** This change is primarily designed to ensure that Hotel Guest (4) has the same effectiveness among all characters by affecting them equally. With the consistency changes listed above this should not be as oppressive as it sounds*
 
 - T2 now grants **Drains all stamina on Failure to Check Out. Doubles the effects of VIP Guest Stays** *(was +150 Damage. +1.5s Stun on Failure to Check Out)*
 

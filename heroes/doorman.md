@@ -1,5 +1,6 @@
 # Doorman
 Last Updated May 22nd
+Passed through after Map update
 
 ## Call Bell (1)
 

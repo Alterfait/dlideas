@@ -14,7 +14,6 @@ Last Updated May 22nd
 - T1 now grants **+1 Charge**
 
 
-
 - T2 now grants **+20 Impact Damage +30 Explosion Damage** *(was +30 Impact Damage +40 Explosion Damage)*
 
 ***Dev Note:** This change is primarily targeted to lower his early power spike in lane with a combination of this T2 and Mystic Burst. This T2 ensures you are able activate Mystic Burst on both Impact or Explosion but keeps the damage lower on average the "spirit nukers" unless you hit both Impact and explosion*
@@ -25,7 +24,7 @@ Last Updated May 22nd
 
 ## Doorway (2)
 
-
+Will Re-evaluate after map and shop changes have settled
 
 ## Luggage Cart (3)
 
